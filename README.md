@@ -1,4 +1,4 @@
-# Sales-Revenue-Analysis-Portfolio-Project
+# Sales Revenue Analysis Portfolio Project
 This project analyzes retail sales data to identify revenue trends across product categories, payment methods, sales locations and discount status. The project demonstrates an end-to-end data analysis workflow including data cleaning, SQL analysis and data visualization.
 
 ## Key Findings
